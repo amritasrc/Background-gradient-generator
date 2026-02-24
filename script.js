@@ -6,8 +6,8 @@ let copyBtn = document.getElementById("copyBtn");
 let angleSlider = document.getElementById("angleSlider");
 let angleValue = document.getElementById("angleValue");
 
-let rgb1 = "#82b8fa";
-let rgb2 = "#a91e67";
+let rgb1 = "#1e1203";
+let rgb2 = "#e70b2b";
 let direction = "to right";
 let angle = 90;
 

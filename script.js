@@ -58,12 +58,14 @@ angleSlider.addEventListener("input", () => {
 const handleButton1 = () => {
     rgb1 = hexvalues();
     btn1.innerText = rgb1;
+    btn1.style.backgroundColor = rgb1;
     updateGradient();
 };
 
 const handleButton2 = () => {
     rgb2 = hexvalues();
     btn2.innerText = rgb2;
+    btn2.style.backgroundColor = rgb2;
     updateGradient();
 };
 

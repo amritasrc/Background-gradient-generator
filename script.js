@@ -6,8 +6,8 @@ let copyBtn = document.getElementById("copyBtn");
 let angleSlider = document.getElementById("angleSlider");
 let angleValue = document.getElementById("angleValue");
 
-let rgb1 = "#82b8fa";
-let rgb2 = "#a91e67";
+let rgb1 = "#1e1203";
+let rgb2 = "#e70b2b";
 let direction = "to right";
 let angle = 90;
 
@@ -58,12 +58,14 @@ angleSlider.addEventListener("input", () => {
 const handleButton1 = () => {
     rgb1 = hexvalues();
     btn1.innerText = rgb1;
+    btn1.style.backgroundColor = rgb1;
     updateGradient();
 };
 
 const handleButton2 = () => {
     rgb2 = hexvalues();
     btn2.innerText = rgb2;
+    btn2.style.backgroundColor = rgb2;
     updateGradient();
 };
 

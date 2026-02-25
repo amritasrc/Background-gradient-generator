@@ -1,35 +1,32 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Background Gradient</title>
-    <link rel="stylesheet" href="style.css">
-</head>
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<body>
+  <body>
     <section>
-        <div>
-            <button id="btn1">#82b8fa</button>
-            <button id="btn2">#a91e67</button>
-            <button id="btn3">to right</button>
-        </div>
-        <div class="angleBox">
-            <label>Angle: <span id="angleValue">90</span>°</label>
-            <input type="range" min="0" max="360" value="90" id="angleSlider">
-        </div>
+      <div>
+        <button id="btn1">#1e1203</button>
+        <button id="btn2">#e70b2b</button>
+        <button id="btn3">to right</button>
+      </div>
+      <div class="angleBox">
+        <label>Angle: <span id="angleValue">90</span>°</label>
+        <input type="range" min="0" max="360" value="90" id="angleSlider" />
+      </div>
+      <div class="copyBox">
         <h2>Copy your code here</h2>
-        <div class="copyBox">
-            <div class="copyCode">
-                background-image: linear-gradient(to right, #82b8fa, #a91e67);
-            </div>
-            <button id="copyBtn">Copy</button>
+        <div class="copyCode">
+          background-image: linear-gradient(to right, #1e1203, #e70b2b);
         </div>
+        <button id="copyBtn">Copy</button>
+      </div>
     </section>
 
-
     <script src="script.js"></script>
-</body>
-
+  </body>
 </html>

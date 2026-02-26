@@ -43,7 +43,7 @@ const updateGradient = () => {
     const dir = getDirectionFromAngle(angle);
 
     copyDiv.innerText =
-        `background-image: linear-gradient(${angle}deg, ${rgb1}, ${rgb2});`;
+        `background: linear-gradient(${angle}deg, ${rgb1}, ${rgb2});`;
 
     btn3.innerText = `${angle}° (${dir})`;
 };
